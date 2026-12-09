@@ -14,16 +14,16 @@ export const profile = {
   name: 'Hamza Elhatimy',
   initials: 'HE',
   email: 'hamzaelhatimy7@gmail.com',
-  phone: '+212 609 510 158',
-  phoneHref: 'tel:+212609510158',
+  phone: '+212 656 280 355',
+  phoneHref: 'tel:+212656280355',
   /* Digits only, as wa.me expects. */
-  whatsapp: '212609510158',
+  whatsapp: '212656280355',
   timezone: 'Africa/Casablanca',
   /* French CV, same file for every locale. Built from cv/cv-fr.html by
      cv/build.sh — edit the HTML and rebuild rather than replacing the PDF. */
   cv: '/cv-hamza-elhatimy.pdf',
-  /* Page-1 render of the PDF for the in-page preview (built by cv/build.sh). */
-  cvPreview: { src: '/cv-preview.webp', width: 1240, height: 1754 },
+  /* Both pages of the PDF stacked for the in-page preview (built by cv/build.sh). */
+  cvPreview: { src: '/cv-preview.webp', width: 1241, height: 3508 },
   /* The original 1107x1421 PNG was 1.65 MB but renders at ~390px wide.
      These derivatives are 26 KB / 40 KB — a 98% reduction. The PNG is kept
      as the final fallback. */
