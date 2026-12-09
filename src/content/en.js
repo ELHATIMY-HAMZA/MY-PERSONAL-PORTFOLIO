@@ -25,8 +25,6 @@ export default {
     cvPreviewAlt: "Preview of Hamza Elhatimy's CV",
     visitLive: 'Visit live app',
     visitLiveAria: (name) => `Visit ${name} live app (opens in a new tab)`,
-    viewSource: 'View source',
-    privateSource: 'Private source',
     techStack: 'Technology stack',
   },
 

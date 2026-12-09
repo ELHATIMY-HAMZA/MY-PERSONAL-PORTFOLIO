@@ -25,8 +25,6 @@ export default {
     cvPreviewAlt: "معاينة السيرة الذاتية لحمزة",
     visitLive: 'زيارة التطبيق',
     visitLiveAria: (name) => `زيارة تطبيق ${name} (في نافذة جديدة)`,
-    viewSource: 'عرض الكود',
-    privateSource: 'كود خاص',
     techStack: 'التقنيات المستخدمة',
   },
 

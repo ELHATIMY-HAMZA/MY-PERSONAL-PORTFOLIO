@@ -1,5 +1,4 @@
-import { ArrowUpRight, FolderGit2, LockKeyhole, ShieldCheck } from 'lucide-react';
-import { GithubIcon } from '../ui/brand-icons';
+import { ArrowUpRight, FolderGit2, ShieldCheck } from 'lucide-react';
 import BlurFade from '../ui/blur-fade';
 import CaseStudyCard from '../ui/case-study-card';
 import ProjectCover from '../ui/project-cover';
@@ -110,23 +109,6 @@ function ProjectRow({ project, index }) {
             {ui.visitLive}
             <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transform-none rtl:-scale-x-100" aria-hidden="true" />
           </a>
-          {project.repoUrl && (
-            <a
-              href={project.repoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-11 items-center gap-2 text-xs font-medium text-ink-100 transition-colors hover:text-accent-200"
-            >
-              <GithubIcon className="size-4" aria-hidden="true" />
-              {ui.viewSource}
-            </a>
-          )}
-          {project.isPrivateSource && (
-            <span className="inline-flex items-center gap-1.5 text-[11px] text-ink-300">
-              <LockKeyhole className="size-3" aria-hidden="true" />
-              {ui.privateSource}
-            </span>
-          )}
         </div>
       </div>
     </article>

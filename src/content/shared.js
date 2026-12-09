@@ -62,8 +62,7 @@ export const projects = [
     id: 'karia',
     name: 'Karia Auto',
     image: '/karia-preview.webp',
-    deployUrl: 'https://kariaauto.com/',
-    isPrivateSource: true,
+    deployUrl: 'https://kariaauto.com',
     stack: [
       { name: 'Next.js', icon: 'nextdotjs' },
       { name: 'TypeScript', icon: 'typescript' },
@@ -78,7 +77,6 @@ export const projects = [
     name: 'Dayweave',
     image: '/dayweave-preview.webp',
     deployUrl: 'https://dayweave-todo-list-app.vercel.app/',
-    isPrivateSource: true,
     stack: [
       { name: 'MongoDB', icon: 'mongodb' },
       { name: 'Express', icon: 'express' },
@@ -91,8 +89,6 @@ export const projects = [
     name: 'Shortlist',
     image: '/shortlist-preview.webp',
     deployUrl: 'https://shortlist-ai-cv-analyser.vercel.app/',
-    repoUrl: 'https://github.com/ELHATIMY-HAMZA/Ai-CV-Analyser-',
-    isPrivateSource: false,
     stack: [
       { name: 'React', icon: 'react' },
       { name: 'Vite', icon: 'vite' },
