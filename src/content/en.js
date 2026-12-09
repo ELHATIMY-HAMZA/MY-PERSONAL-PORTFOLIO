@@ -102,10 +102,22 @@ export default {
   work: {
     kicker: 'Selected work',
     title: 'Proof, not promises',
-    lead: 'Two live web apps I designed and built, and ad campaigns with real numbers from Ads Manager.',
+    lead: 'Three live web apps I designed and built, and ad campaigns with real numbers from Ads Manager.',
     webLabel: 'Web apps',
     adsLabel: 'Ads & growth',
     projects: {
+      karia: {
+        category: 'SaaS · Car rental',
+        coverLabel: 'Multi-tenant SaaS',
+        status: 'Live in production',
+        tagline: 'The operating system for Moroccan car-rental agencies.',
+        description:
+          'Rental agencies in Morocco still run on paper, Excel and WhatsApp. Karia Auto puts fleet, customers, reservations, contracts, invoices, fines and cash in one mobile-first app, in French and Arabic. Double bookings are impossible by design, invoices meet Moroccan legal rules, and bilingual contract PDFs and CIN card OCR save hours at the counter.',
+        imageAlt:
+          "Karia Auto's reservation planning: a monthly calendar of bookings next to a reservation's details and payment.",
+        stackLabel: 'Built with',
+        auth: 'Clerk organizations · row-level security per agency',
+      },
       dayweave: {
         category: 'Productivity',
         coverLabel: 'Full-stack app',

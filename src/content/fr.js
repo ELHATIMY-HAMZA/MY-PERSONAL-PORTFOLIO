@@ -102,10 +102,22 @@ export default {
   work: {
     kicker: 'Réalisations',
     title: 'Des preuves, pas des promesses',
-    lead: "Deux applications web en ligne que j'ai conçues et développées, et des campagnes publicitaires avec de vrais chiffres.",
+    lead: "Trois applications web en ligne que j'ai conçues et développées, et des campagnes publicitaires avec de vrais chiffres.",
     webLabel: 'Applications web',
     adsLabel: 'Publicité & croissance',
     projects: {
+      karia: {
+        category: 'SaaS · Location de voitures',
+        coverLabel: 'SaaS multi-agences',
+        status: 'En production',
+        tagline: "Le logiciel de gestion des agences de location au Maroc.",
+        description:
+          "Les agences de location marocaines travaillent encore sur papier, Excel et WhatsApp. Karia Auto réunit flotte, clients, réservations, contrats, factures, amendes et caisse dans une seule application mobile, en français et en arabe. La double réservation est impossible, les factures respectent la réglementation marocaine, et les contrats PDF bilingues et l'OCR de la CIN font gagner des heures au comptoir.",
+        imageAlt:
+          "Planning des réservations de Karia Auto : calendrier mensuel des locations à côté du détail et du paiement d'une réservation.",
+        stackLabel: 'Développé avec',
+        auth: 'Organisations Clerk · isolation des données par agence',
+      },
       dayweave: {
         category: 'Productivité',
         coverLabel: 'Application full-stack',

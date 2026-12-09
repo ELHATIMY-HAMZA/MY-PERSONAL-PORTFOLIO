@@ -59,6 +59,21 @@ export const serviceIds = ['web', 'ads', 'automation', 'funnel'];
 
 export const projects = [
   {
+    id: 'karia',
+    name: 'Karia Auto',
+    image: '/karia-preview.webp',
+    deployUrl: 'https://kariaauto.com/',
+    isPrivateSource: true,
+    stack: [
+      { name: 'Next.js', icon: 'nextdotjs' },
+      { name: 'TypeScript', icon: 'typescript' },
+      { name: 'PostgreSQL', icon: 'postgresql' },
+      { name: 'Supabase', icon: 'supabase' },
+      { name: 'Clerk', icon: 'clerk' },
+      { name: 'Vercel', icon: 'vercel' },
+    ],
+  },
+  {
     id: 'dayweave',
     name: 'Dayweave',
     image: '/dayweave-preview.webp',
